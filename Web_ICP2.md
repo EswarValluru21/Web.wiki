@@ -23,7 +23,7 @@ HTML Task
 •any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
 
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_1_1.png
+       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_1_1.png?
 raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_1_2.png?raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_1_3.png?raw=true)
@@ -39,7 +39,7 @@ raw=true)
 2.As shown in the Image, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
            
 
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_1.png
+       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_1.png?
 raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_2.png?raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_3.png?raw=true)
@@ -58,7 +58,7 @@ raw=true)
 •The cube should be center-aligned
 •No mandatory of colors (you can choose colors of your like)
    
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_3_1.png
+       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_3_1.png?
 raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_3_2.png?raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_3_3.png?raw=true)
