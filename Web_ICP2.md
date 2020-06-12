@@ -39,7 +39,8 @@ raw=true)
 2.As shown in the Image, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
            
 
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_1.png?raw=true)
+       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_1.png
+raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_2.png?raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_3.png?raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_4.png?raw=true)
