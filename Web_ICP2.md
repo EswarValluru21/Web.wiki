@@ -58,7 +58,7 @@ raw=true)
 •The cube should be center-aligned
 •No mandatory of colors (you can choose colors of your like)
    
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_3_1.png?
+       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_3_1.png
 raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_3_2.png?raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_3_3.png?raw=true)
