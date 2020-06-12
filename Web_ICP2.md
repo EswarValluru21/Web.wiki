@@ -23,8 +23,7 @@ HTML Task
 •any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
 
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_1_1.png?
-raw=true)
+       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_1_1.png?raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_1_2.png?raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_1_3.png?raw=true)
        ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_1_4.png?raw=true)
