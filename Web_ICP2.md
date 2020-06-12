@@ -37,19 +37,17 @@ HTML Task
 1.Download the Source Code and run the starter code given in the 'Inclass' folder with WebStorm
 2.As shown in the Image, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
            
-
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_1.png?
-raw=true)
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_2.png?raw=true)
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_3.png?raw=true)
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_4.png?raw=true)
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_5.png?raw=true)
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_6.png?raw=true)
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_7.png?raw=true)
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_8.png?raw=true)
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_9.png?raw=true)
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_10.png?raw=true)
-       ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_11.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_1.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_2.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_3.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_4.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_5.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_6.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_7.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_8.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_9.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_10.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP2/Web_Lesson2/Screenshots/Icp2_2_11.png?raw=true)
 
 
 3. As shown in the Image, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements
