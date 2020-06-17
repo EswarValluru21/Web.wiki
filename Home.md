@@ -145,7 +145,7 @@ i. Mockup: Link to the mockup(in the case below image is not clear)
 •	Since we need to make the screen responsive, we use different classes for different screen resolutions.
 •	So we also use the classes such as col-lg-2 for large screens, col-md-2 for medium screens, col-sm-2 for small screens and sol-xs-2 for extra small devices.
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_31.png?raw=true)
 
 •	I also have the classes such as float-left and float-right classes.
 •	For some specific images we mention the width where ever necessary using the inline css.
@@ -156,22 +156,30 @@ i. Mockup: Link to the mockup(in the case below image is not clear)
 •	To display my name and designation, I have used a font ‘Lato’ which is been taken from the google fonts api, which I have included in the head section.
  
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_32.png?raw=true)
+
+
 •	Since the whole screen is divided into 12 parts by bootstrap, I need to display three tiles or divs as mentioned in the mockups, so I have used col-lg-4.
 
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_33.png?raw=true)
+
 
 •	Below screen displays a row with my photo at the left.
 •	Name and designation on the right.
 •	The next division contains a huge image.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_34.png?raw=true)
+
 
 •	The last division contains featured work - three parts, which contains three images representing three projects with the links containing the github links.
 
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_35.png?raw=true)
 
 
 •	Since we designed the screen for responsiveness, we are decreasing the width of the screen and showing that the screen is responsive.
 •	Even though we reduce the size of the screen, all the parts of the screen are aligned in the same way, there is no horizontal scroll bar and all the sizes are reduced according to the scree size.
 
  
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_36.png?raw=true)
