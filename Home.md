@@ -20,31 +20,31 @@ Bootstrap, JavaScript
 In Class Programming (ICP):
 
 1.Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors).
-a)	Build the game of rock paper scissors using JavaScript
-b)	A basic UI will be necessary
+a)	Build the game of rock paper scissors using JavaScript<br>
+b)	A basic UI will be necessary<br>
 
-•	This is the html page for the rock-paper-scissors game.
-•	Have included the CSS file in the head tag.
-•	First, we have a header with the game as the heading with some background color and margins.
-•	We have displayed three separate images for rock, paper and scissors.
+•	This is the html page for the rock-paper-scissors game.<br>
+•	Have included the CSS file in the head tag.<br>
+•	First, we have a header with the game as the heading with some background color and margins.<br>
+•	We have displayed three separate images for rock, paper and scissors.<br>
 
  ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_12.png?raw=true)
  
 
-•	We have displayed the option that the user has selected in one division.
-•	And the option the computer has generated as another option with heading for both the images.
-•	Then we have displayed the result, whether the user has won or lost or it’s a tie using some gifs.
-•	Also displayed the result in words.
-•	Have included the javascript file at the end, as it is the best practice. 
+•	We have displayed the option that the user has selected in one division.<br>
+•	And the option the computer has generated as another option with heading for both the images.<br>
+•	Then we have displayed the result, whether the user has won or lost or it’s a tie using some gifs.<br>
+•	Also displayed the result in words.<br>
+•	Have included the javascript file at the end, as it is the best practice.<br> 
 
  ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_13.png?raw=true)
 
 
-•	Below is the CSS file, which we have used to style our game.
-•	I have used some of the pseudo class selectors such as :hover.
-•	And pseudo element such as ::after to the selector.
-•	Have used the CSS for the class as well as for ids.
-•	Some of the CSS stylings are given to the tags directly.
+•	Below is the CSS file, which we have used to style our game.<br>
+•	I have used some of the pseudo class selectors such as :hover.<br>
+•	And pseudo element such as ::after to the selector.<br>
+•	Have used the CSS for the class as well as for ids.<br>
+•	Some of the CSS stylings are given to the tags directly.<br>
  
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_14.png?raw=true)
 
