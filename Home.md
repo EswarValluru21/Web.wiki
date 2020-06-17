@@ -20,8 +20,8 @@ Bootstrap, JavaScript
 <b>In Class Programming (ICP):</b>
 
 <b>1.Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors).</b><br>
-a)	Build the game of rock paper scissors using JavaScript<br>
-b)	A basic UI will be necessary<br>
+<b>a)	Build the game of rock paper scissors using JavaScript</b><br>
+<b>b)	A basic UI will be necessary</b><br>
 
 •	This is the html page for the rock-paper-scissors game.<br>
 •	Have included the CSS file in the head tag.<br>
@@ -33,7 +33,7 @@ b)	A basic UI will be necessary<br>
 
 •	We have displayed the option that the user has selected in one division.<br>
 •	And the option the computer has generated as another option with heading for both the images.<br>
-•	Then we have displayed the result, whether the user has won or lost or it’s a tie using some gifs.<br>
+•	Then we have displayed the result, whether the user has won or lost or it’s a tie using some <b>gifs</b>.<br>
 •	Also displayed the result in words.<br>
 •	Have included the javascript file at the end, as it is the best practice.<br> 
 
@@ -41,8 +41,8 @@ b)	A basic UI will be necessary<br>
 
 
 •	Below is the CSS file, which we have used to style our game.<br>
-•	I have used some of the pseudo class selectors such as :hover.<br>
-•	And pseudo element such as ::after to the selector.<br>
+•	I have used some of the pseudo class selectors such as <b>:hover</b>.<br>
+•	And pseudo element such as <b>::after</b> to the selector.<br>
 •	Have used the CSS for the class as well as for ids.<br>
 •	Some of the CSS stylings are given to the tags directly.<br>
  
@@ -55,13 +55,13 @@ b)	A basic UI will be necessary<br>
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_16.png?raw=true)
 
-•	This is the javascript file for the game using bootstrap.js.<br>
+•	This is the javascript file for the game using <b>bootstrap.js</b>.<br>
 •	The function getUserChoice() takes the userInput(the option which the user has selected) as the parameter.<br>
 •	First, the userInput is converted to lower case.<br>
-•	Then we are using an ‘if’ conditional statement and comparing the userInput with rock or paper or scissors and returning the user’s choice.<br>
+•	Then we are using an <b>‘if’</b> conditional statement and comparing the userInput with rock or paper or scissors and returning the user’s choice.<br>
 •	The function getComputerChoice() is used to generate the random choice.<br>
-•	Using math.random() function we are generating a random number and then calculating the floor of the number.<br>
-•	Using the switch case we are returning the computer’s choice.<br>
+•	Using <b>math.random()</b> function we are generating a random number and then calculating the <b>floor</b> of the number.<br>
+•	Using the <b>switch case</b> we are returning the computer’s choice.<br>
 •	The function determineWinner() takes the user’s choice and computer’s choice as input and will determine the winner.<br>
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_17.png?raw=true)
@@ -69,13 +69,13 @@ b)	A basic UI will be necessary<br>
 
 
 
-•	By using the if else conditional statements, comparing the user’s choice and computer’s choice, the winner is determined.<br>
+•	By using the <b>if else conditional statements</b>, comparing the user’s choice and computer’s choice, the winner is determined.<br>
 •	As we know the game rules, the stronger one will win.<br>
 •	After comparing the choices of both the user and computer, the result is returned.<br>
 •	The function playGame() is the main function which is called in the html page.<br>
 •	This function will first give the user’s choice as an alert.<br>
-•	Then using the document.getElementById() we are changing the stylings of some of the tags which has that particular id.<br>
-•	By using the same methods we are displaying some of the hidden divs, by changing their display properties to ‘block’.<br>
+•	Then using the <b>document.getElementById()</b> we are changing the stylings of some of the tags which has that particular id.<br>
+•	By using the same methods we are displaying some of the hidden divs, by changing their display properties to <b>‘block’</b>.<br>
 
  ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_18.png?raw=true)
 
@@ -90,18 +90,18 @@ b)	A basic UI will be necessary<br>
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_19.png?raw=true)
 
 •	We are also loading a gif using the .src property and displaying the gif according to the result obtained.
-•	By using the innerHTML we are displaying the result in words.<br>
+•	By using the <b>innerHTML</b> we are displaying the result in words.<br>
 
  ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_20.png?raw=true)
 
 •	This is the html page we have created.<br>
 •	It displays the header and three different images for all three rock, paper and scissors.<br>
-•	These are clickable images, which ever option the user wants to select can click on the image.<br>
+•	These are <b>clickable images</b>, which ever option the user wants to select can click on the image.<br>
  
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_21.png?raw=true)
 
 
-•	After clicking on the image, the alert displays the option the user has selected.<br>
+•	After clicking on the image, the <b>alert</b> displays the option the user has selected.<br>
 •	You can then click on ok button and view the result.<br>
  
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_22.png?raw=true)
@@ -125,15 +125,15 @@ b)	A basic UI will be necessary<br>
 
 
 <b>2.RWD Task</b><br>
-a. Create a page that looks like the below mockup.<br>
-b. Download the starter code from here.<br>
-c. Follow the TODO instructions in the 'input.html' file.<br>
-d. Make the page responsive and check its responsiveness as the screen size increases or decreases.<br>
-e. The font in the mockup looks different from what we have in the code now.<br>
-f. Find the closest possible font to the one in the mockup and replace the existing font with it (Hint: Visit https://fonts.google.com/and look for "Play", "Rambla", "Lato", "Orbitron". One of them might be the font we need!).<br>
-g. Two colored squares and their respective hexadecimal numbers are given on the left side serve as only a reference for the colors used for the text content in the mockup.<br>
-h. They are not a part of the final page that we build. Make the page as close as possible to the mockup. You can use your images, though.<br>
-i. Mockup: Link to the mockup(in the case below image is not clear).<br>
+<b>a. Create a page that looks like the below mockup.</b><br>
+<b>b. Download the starter code from here.</b><br>
+<b>c. Follow the TODO instructions in the 'input.html' file.</b><br>
+<b>d. Make the page responsive and check its responsiveness as the screen size increases or decreases.</b><br>
+<b>e. The font in the mockup looks different from what we have in the code now.</b><br>
+<b>f. Find the closest possible font to the one in the mockup and replace the existing font with it (Hint: Visit https://fonts.google.com/and look for "Play", "Rambla", "Lato", "Orbitron". One of them might be the font we need!).</b><br>
+<b>g. Two colored squares and their respective hexadecimal numbers are given on the left side serve as only a reference for the colors used for the text content in the mockup.</b><br>
+<b>h. They are not a part of the final page that we build. Make the page as close as possible to the mockup. You can use your images, though.</b><br>
+<b>i. Mockup: Link to the mockup(in the case below image is not clear).</b><br>
 
 
 •	The below shown is the html page.<br>
@@ -141,25 +141,25 @@ i. Mockup: Link to the mockup(in the case below image is not clear).<br>
 •	Except for some margins and colors all the other stylings are used from the bootstrap css file.<br>
 •	The main div is given the class container.<br>
 •	The whole screen is divided into rows by using the class row from the bootstrap css.<br>
-•	As the row contains columns, we use the classes col-lg-2 which serves the purpose of the columns.<br>
+•	As the row contains columns, we use the classes <b>col-lg-2</b> which serves the purpose of the columns.<br>
 •	Since we need to make the screen responsive, we use different classes for different screen resolutions.<br>
-•	So we also use the classes such as col-lg-2 for large screens, col-md-2 for medium screens, col-sm-2 for small screens and sol-xs-2 for extra small devices.<br>
+•	So we also use the classes such as col-lg-2 for large screens, <b>col-md-2</b> for medium screens, <b>col-sm-2</b> for small screens and <b>col-xs-2</b> for extra small devices.<br>
 
  ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_31.png?raw=true)
 
 •	I also have the classes such as float-left and float-right classes.<br>
 •	For some specific images we mention the width where ever necessary using the inline css.<br>
 •	I have used my github links for the projects urls in anchor tag.<br>
-•	Since the whole screen is divided into 12 parts by bootstrap, I need to display three tiles or divs as mentioned in the mockups, so I have used col-lg-4.<br>
-•	In the second row I need to display a huge image, so I have used col-lg-12.<br>
-•	In the first row, I need one small div to display my image, so I have used col-lg-2, and a little bigger div to display my name and designation, so I have used col-lg-4.<br>
-•	To display my name and designation, I have used a font ‘Lato’ which is been taken from the google fonts api, which I have included in the head section.<br>
+•	Since the whole screen is divided into 12 parts by bootstrap, I need to display three tiles or divs as mentioned in the mockups, so I have used <b>col-lg-4.</b><br>
+•	In the second row I need to display a huge image, so I have used <b>col-lg-12.</b><br>
+•	In the first row, I need one small div to display my image, so I have used <b>col-lg-2</b>, and a little bigger div to display my name and designation, so I have used <b>col-lg-4</b>.<br>
+•	To display my name and designation, I have used a font <b>‘Lato’</b> which is been taken from the google fonts api, which I have included in the head section.<br>
  
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_32.png?raw=true)
 
 
-•	Since the whole screen is divided into 12 parts by bootstrap, I need to display three tiles or divs as mentioned in the mockups, so I have used col-lg-4.<br>
+•	Since the whole screen is divided into <b>12</b> parts by bootstrap, I need to display three tiles or divs as mentioned in the mockups, so I have used <b>col-lg-4.</b><br>
 
  
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_33.png?raw=true)
@@ -172,13 +172,13 @@ i. Mockup: Link to the mockup(in the case below image is not clear).<br>
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_34.png?raw=true)
 
 
-•	The last division contains featured work - three parts, which contains three images representing three projects with the links containing the github links.<br>
+•	The last division contains featured work - three parts, which contains three images representing three projects with the links containing the <b>github links.</b><br>
 
  
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_35.png?raw=true)
 
 
-•	Since we designed the screen for responsiveness, we are decreasing the width of the screen and showing that the screen is responsive.<br>
+•	Since we designed the screen for <b>responsiveness</b>, we are decreasing the width of the screen and showing that the screen is responsive.<br>
 •	Even though we reduce the size of the screen, all the parts of the screen are aligned in the same way, there is no horizontal scroll bar and all the sizes are reduced according to the scree size.<br>
 
  
