@@ -19,7 +19,7 @@ Bootstrap, JavaScript
 
 <b>In Class Programming (ICP):</b>
 
-<b>1.Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors).</b>
+<b>1.Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors).</b><br>
 a)	Build the game of rock paper scissors using JavaScript<br>
 b)	A basic UI will be necessary<br>
 
