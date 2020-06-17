@@ -180,6 +180,7 @@ Bootstrap, JavaScript
 
 •	Since we designed the screen for <b>responsiveness</b>, we are decreasing the width of the screen and showing that the screen is responsive.<br>
 •	Even though we reduce the size of the screen, all the parts of the screen are aligned in the same way, there is no horizontal scroll bar and all the sizes are reduced according to the scree size.<br>
+•	To make it responsive all the css I have used inline is written in <b>percentages</b> which is the best practice.
 
  
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_36.png?raw=true)
