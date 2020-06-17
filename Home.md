@@ -29,14 +29,7 @@ b)	A basic UI will be necessary
 •	We have displayed three separate images for rock, paper and scissors.
 
  ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_12.png?raw=true)
- ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_13.png?raw=true)
-
-
-
-
-
-
-
+ 
 
 •	We have displayed the option that the user has selected in one division.
 •	And the option the computer has generated as another option with heading for both the images.
@@ -44,7 +37,7 @@ b)	A basic UI will be necessary
 •	Also displayed the result in words.
 •	Have included the javascript file at the end, as it is the best practice. 
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_13.png?raw=true)
 
 
 •	Below is the CSS file, which we have used to style our game.
@@ -53,10 +46,14 @@ b)	A basic UI will be necessary
 •	Have used the CSS for the class as well as for ids.
 •	Some of the CSS stylings are given to the tags directly.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_14.png?raw=true)
 
 
- 
- 
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_15.png?raw=true)
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_16.png?raw=true)
 
 •	This is the javascript file for the game using bootstrap.js
 •	The function getUserChoice() takes the userInput(the option which the user has selected) as the parameter.
@@ -67,7 +64,7 @@ b)	A basic UI will be necessary
 •	Using the switch case we are returning the computer’s choice.
 •	The function determineWinner() takes the user’s choice and computer’s choice as input and will determine the winner.
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_17.png?raw=true)
  
 
 
@@ -80,7 +77,7 @@ b)	A basic UI will be necessary
 •	Then using the document.getElementById() we are changing the stylings of some of the tags which has that particular id.
 •	By using the same methods we are displaying some of the hidden divs, by changing their display properties to ‘block’.
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_18.png?raw=true)
 
 •	I have taken two variables and getting the user’s choice from the method getUserChoice and computer’s choice from the method getComputerChoice.
 •	By using the console.log we are displaying the user’s choice and computer’s choice.
@@ -90,31 +87,42 @@ b)	A basic UI will be necessary
 •	Using the document.getElementById function we load the specific image based on the result, user’s choice and computer’s choice by using the conditional statements.
  
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_19.png?raw=true)
+
 •	We are also loading a gif using the .src property and displaying the gif according to the result obtained.
 •	By using the innerHTML we are displaying the result in words.
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_20.png?raw=true)
 
 •	This is the html page we have created.
 •	It displays the header and three different images for all three rock, paper and scissors.
 •	These are clickable images, which ever option the user wants to select can click on the image.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_21.png?raw=true)
+
 
 •	After clicking on the image, the alert displays the option the user has selected.
 •	You can then click on ok button and view the result.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_22.png?raw=true)
+
 
 •	Now the computer will generate a random choice using our javascript code.
 •	Then the choices are compared and the result is displayed by using a gif and text.
 •	There are three results – win, lost and tie.
 •	The below screen shows the winning option.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_23.png?raw=true)
+
+
 •	The below screen displays the losing condition, where the user lost and the computer win.
  
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_24.png?raw=true)
 
 •	The below screen displaying the tie result, where neither the user nor the computer lost.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_25.png?raw=true)
+
 
 2.RWD Task
 a. Create a page that looks like the below mockup.
