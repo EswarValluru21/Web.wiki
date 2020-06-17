@@ -7,7 +7,7 @@ Eswar Valluru -41
  
 	
 
-Lesson Overview:<br>
+<b>Lesson Overview:</b><br>
 It covers the basics of Bootstrap, especially the Grid Layout in Bootstrap, the fundamentals of RWD (Responsive Web Design), and some JavaScript.
 
 Use Case Description: <br>
