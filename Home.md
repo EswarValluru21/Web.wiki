@@ -7,13 +7,13 @@ Eswar Valluru -41
  
 	
 
-Lesson Overview:
+Lesson Overview:<br>
 It covers the basics of Bootstrap, especially the Grid Layout in Bootstrap, the fundamentals of RWD (Responsive Web Design), and some JavaScript.
 
-Use Case Description: 
+Use Case Description: <br>
 A basic Calculator that can perform all the arithmetic operations using necessary JavaScript (loops, conditions, switch statements).
 
-Programming elements: 
+Programming elements: <br>
 Bootstrap, JavaScript
 
 
