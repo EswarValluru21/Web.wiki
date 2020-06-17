@@ -1,25 +1,25 @@
-Web_Lesson 3: Bootstrap and JavaScript
+<b>Web_Lesson 3: Bootstrap and JavaScript</b>
 
 
 
 
-Eswar Valluru -41
+<b>Eswar Valluru -41</b>
  
 	
 
 <b>Lesson Overview:</b><br>
 It covers the basics of Bootstrap, especially the Grid Layout in Bootstrap, the fundamentals of RWD (Responsive Web Design), and some JavaScript.
 
-Use Case Description: <br>
+<b>Use Case Description:</b> <br>
 A basic Calculator that can perform all the arithmetic operations using necessary JavaScript (loops, conditions, switch statements).
 
-Programming elements: <br>
+<b>Programming elements:</b> <br>
 Bootstrap, JavaScript
 
 
-In Class Programming (ICP):
+<b>In Class Programming (ICP):</b>
 
-1.Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors).
+<b>1.Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors).</b>
 a)	Build the game of rock paper scissors using JavaScript<br>
 b)	A basic UI will be necessary<br>
 
@@ -124,7 +124,7 @@ b)	A basic UI will be necessary<br>
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP3/Web_Lesson3/Screenshots/icp3_25.png?raw=true)
 
 
-2.RWD Task<br>
+<b>2.RWD Task</b><br>
 a. Create a page that looks like the below mockup.<br>
 b. Download the starter code from here.<br>
 c. Follow the TODO instructions in the 'input.html' file.<br>
