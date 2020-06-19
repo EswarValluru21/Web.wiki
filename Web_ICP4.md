@@ -1,29 +1,28 @@
-Web_Lesson 4:<br> JQuery and JavaScript<br>
+<b>Web_Lesson 4:</b><br> JQuery and JavaScript<br>
 
-Eswar Valluru -41<br>
+<b>Eswar Valluru -41</b><br>
 
- 
-Lesson Overview:<br>
+<b>Lesson Overview:</b><br>
 We briefly look into object-oriented JavaScript along with jQuery. We also learn how to access APIs using jQuery.<br>
 
-Use Case Description:<br>
+<b>Use Case Description:</b><br>
 1.Hangman using JavaScriptBuild the Hangman game using JavaScript. It helps to understand the object-oriented JavaScript along with the basic JavaScript elements.<br>
 2.To-do List A simple app to maintain a to-do list and mark completed ones using jQuery.<br>
 3.Hangman using APIIt introduces the useful concept of using APIs.<br>
 
-Programming elements:<br>
+<b>Programming elements:</b><br>
 JavaScript (OO)<br>
 
-In Class Programming (ICP):<br>
-1.Hover Image: Look at the Image I and Image II for reference. When the user mouse hovers on the image, it should change the background of the empty frame with relevant images and text. For example, when the mouse hovered on the first image in Image I, it should change the contents (both background-image and text) of the empty frame, as shown in ImageII.<br>
+<b>In Class Programming (ICP):</b><br>
+<b>1.Hover Image:</b> Look at the Image I and Image II for reference. When the user mouse hovers on the image, it should change the background of the empty frame with relevant images and text. For example, when the mouse hovered on the first image in Image I, it should change the contents (both background-image and text) of the empty frame, as shown in ImageII.<br>
 
 •	The below code shows the html page for the hover image.<br>
 •	First, I have a div to display the image which is hovered.<br>
 •	Then, the three images are displayed. These images also have the alternate text which is to be displayed in the first div along with the image.<br>
 •	There are two events bound to these three images. One is the onmouseout.<br>
-•	Onmouseout a function is been called, which is defined in the javascript file.<br>
-•	The second event is onmouseover. A function update() is been called, which also is defined in the javascript file.<br>
-•	In the update method we pass ‘this’ as the parameter, which means the current active object is been sent to the method.<br>
+•	<b>Onmouseout</b> a function is been called, which is defined in the javascript file.<br>
+•	The second event is <b>onmouseover</b>. A function update() is been called, which also is defined in the javascript file.<br>
+•	In the update method we pass <b>‘this’</b> as the parameter, which means the current active object is been sent to the method.<br>
 •	Since we have used the jquery, we have added jquery.js and included that at the bottom, before closing the body.<br>
 •	As it is the best practice to add the javascript file at the end of the body, we have added our javascript file at the ending.  <br>
  
@@ -32,7 +31,7 @@ In Class Programming (ICP):<br>
 
 •	This is the javascript file that contains the above mentioned two methods – undo() and update(this).<br>
 •	In the unDo() function, I just need to remove the background image and give the default text.<br>
-•	So, using jquery alias $, I have taken the div id which is ‘image’, and changed its css property – background image to none and by using html have replaced the text with the default text.<br>
+•	So, using <b>jquery alias $</b>, I have taken the div id which is ‘image’, and changed its css property – background image to none and by using html have replaced the text with the default text.<br>
 •	In update() function, I have taken the same div id and add the background image by using the this object and also by using html have displayed the this object’s alt text.<br>
 
 
@@ -52,12 +51,12 @@ In Class Programming (ICP):<br>
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_13.png?raw=true)
 
-•	I hovered on the first image, so the first image is displayed in the div with id ‘image’.<br>
-•	Along with the image, the alt text also is displayed which says ‘Batter is ready’.<br>
+•	I hovered on the first image, so the first image is displayed in the div with id <b>‘image’</b>.<br>
+•	Along with the image, the alt text also is displayed which says <b>‘Batter is ready’</b>.<br>
  
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_14.png?raw=true)
 
-GitHub User Finder:<br>
+<b>GitHub User Finder:</b><br>
 Create an app which makes the call to the GitHubAPI (https://api.github.com/) and displays the following user's account details when any user searched by username.<br>
 •Name of the user<br>
 •The ID of the user<br>
@@ -78,7 +77,7 @@ Create an app which makes the call to the GitHubAPI (https://api.github.com/) an
 
 •	To display all the important fields of the profile, I have used a table to display it in a structured way.<br>
 •	Used tr for rows and td for columns.<br>
-•	To highlight the columns names have used bold and italic using the tags bold and emphasis, I can also use th tag, but just chose bold and emphasis.<br>
+•	To highlight the columns names have used bold and italic using the tags bold and emphasis, I can also use <b>th</b> tag, but just chose bold and emphasis.<br>
 •	Lastly, I have used a button, to return to the original input box and search for another github username.<br>
  
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_21.png?raw=true)
@@ -105,7 +104,7 @@ Create an app which makes the call to the GitHubAPI (https://api.github.com/) an
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_23.png?raw=true) 
 
 
-•	If the response is 200 which means ‘ok’, then a function showUser() is called to display all the required fields.<br>
+•	If the response is 200 which means <b>‘ok’</b>, then a function showUser() is called to display all the required fields.<br>
 •	If the response is anything other than 200, the a function noSuchUser() is called to display the error alert.<br>
 •	Another event is bound on click of the button with class refresh, here we hide and show few divs according to the idea.<br>
  
