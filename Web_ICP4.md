@@ -73,12 +73,15 @@ Create an app which makes the call to the GitHubAPI (https://api.github.com/) an
 •	The last div is the information div, which displays all the information of that profile.
  
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_20.png?raw=true)
+
 
 •	To display all the important fields of the profile, I have used a table to display it in a structured way.
 •	Used tr for rows and td for columns.
 •	To highlight the columns names have used bold and italic using the tags bold and emphasis, I can also use th tag, but just chose bold and emphasis.
 •	Lastly, I have used a button, to return to the original input box and search for another github username.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_21.png?raw=true)
 
 
 •	The below javascript file contains all the functions with jquery.
@@ -90,6 +93,8 @@ Create an app which makes the call to the GitHubAPI (https://api.github.com/) an
 •	Also I am hiding and showing few divs based on the functionality. 
  
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_22.png?raw=true)
+
 
 •	The function noSuchUser() takes the username as the input parameter and gives an alert saying that there is no profile we can retrieve or find with this username.
 •	The main function is the ‘document.ready’ which gets executed after the document is loaded and ready.
@@ -97,39 +102,48 @@ Create an app which makes the call to the GitHubAPI (https://api.github.com/) an
 •	This function sees whether the enter is pressed, if pressed takes the username by using the this keyword assigns it to a variable and empties the input box.
 •	Now a function getGithubInfo() is called by sending the username as the parameter and stores the returned status into a variable ‘response’
 
- 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_23.png?raw=true) 
+
 
 •	If the response is 200 which means ‘ok’, then a function showUser() is called to display all the required fields.
 •	If the response is anything other than 200, the a function noSuchUser() is called to display the error alert.
 •	Another event is bound on click of the button with class refresh, here we hide and show few divs according to the idea.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_24.png?raw=true)
+
 
 •	Below shown is the css file that I have used for the UI.
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_25.png?raw=true)
   
 
 •	I have used hover selector, to change the cursor shape when we hover over the button to click.
  
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_26.png?raw=true)
 
 •	Below is the result of our html page.
 •	On load it only displays the input box, which enables the user to give their input username of the profile they want to search for.
  
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_27.png?raw=true)
+
 
 •	After entering their required username, the user needs to hit on enter.
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_28.png?raw=true)
  
 
 •	After hitting on enter, the input box disappears, and the profile gets displayed with the profile picture followed by the details of the profile.
 •	At the end a new button also has appeared, which allows the user to search for any other profile.
 •	If the user hovers on the button, he can see that the shape of the cursor also changes to ‘grab’.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_29.png?raw=true)
 
 
 •	If the user clicks on that button all the details and photo gets disappeared and the input box appears again.
 
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_30.png?raw=true)
 
 
 
