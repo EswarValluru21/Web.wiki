@@ -1,4 +1,4 @@
-Web_Lesson 4: JQuery and JavaScript<br>
+Web_Lesson 4:<br> JQuery and JavaScript<br>
 
 Eswar Valluru -41<br>
 
