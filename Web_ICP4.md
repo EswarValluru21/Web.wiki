@@ -1,24 +1,6 @@
 Web_Lesson 4: JQuery and JavaScript
 
-
-
-
 Eswar Valluru -41
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
  
 Lesson Overview:
@@ -45,26 +27,35 @@ In Class Programming (ICP):
 •	Since we have used the jquery, we have added jquery.js and included that at the bottom, before closing the body.
 •	As it is the best practice to add the javascript file at the end of the body, we have added our javascript file at the ending.  
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_10.png?raw=true)
+
 
 •	This is the javascript file that contains the above mentioned two methods – undo() and update(this).
 •	In the unDo() function, I just need to remove the background image and give the default text.
 •	So, using jquery alias $, I have taken the div id which is ‘image’, and changed its css property – background image to none and by using html have replaced the text with the default text.
 •	In update() function, I have taken the same div id and add the background image by using the this object and also by using html have displayed the this object’s alt text.
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_11.png?raw=true)
  
 
 •	For the image div, the background image url is left blank, so that we can populate it with whichever image src url we hover on.
 •	Have added some borders, margins, alignments and background colors to design the page.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_12.png?raw=true)
+
 
 •	This is the html page output.
 •	The div with the text ‘Hover over an image to display’ is the div with id ‘image’ which I have previously mentioned. 
 •	So if you hover on any of below three images, that image gets displayed in the above div. 
  
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_13.png?raw=true)
+
 •	I hovered on the first image, so the first image is displayed in the div with id ‘image’.
 •	Along with the image, the alt text also is displayed which says ‘Batter is ready’.
  
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_14.png?raw=true)
 
 GitHub User Finder:
 Create an app which makes the call to the GitHubAPI (https://api.github.com/) and displays the following user's account details when any user searched by username.
