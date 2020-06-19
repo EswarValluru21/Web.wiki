@@ -115,35 +115,37 @@ Create an app which makes the call to the GitHubAPI (https://api.github.com/) an
 •	Below shown is the css file that I have used for the UI.
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_25.png?raw=true)
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_26.png?raw=true)
   
 
 •	I have used hover selector, to change the cursor shape when we hover over the button to click.
  
-![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_26.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_27.png?raw=true)
 
 •	Below is the result of our html page.
 •	On load it only displays the input box, which enables the user to give their input username of the profile they want to search for.
  
 
-![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_27.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_28.png?raw=true)
 
 
 •	After entering their required username, the user needs to hit on enter.
 
-![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_28.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_29.png?raw=true)
  
 
 •	After hitting on enter, the input box disappears, and the profile gets displayed with the profile picture followed by the details of the profile.
 •	At the end a new button also has appeared, which allows the user to search for any other profile.
 •	If the user hovers on the button, he can see that the shape of the cursor also changes to ‘grab’.
  
-![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_29.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_30.png?raw=true)
 
 
 •	If the user clicks on that button all the details and photo gets disappeared and the input box appears again.
 
  
-![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_30.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP4/Web_Lesson4/Screenshots/icp4_28.png?raw=true)
 
 
 
