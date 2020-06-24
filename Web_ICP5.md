@@ -114,33 +114,23 @@ In Class Programming (ICP):
 •	Lastly, I have displayed the countdown timer.
 •	Only after we click the start button the timer starts and updates for every second.
 
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/25.png?raw=true)
  
 
 •	The below screen shows the newly added tasks.
 •	As soon as we add the task, the delete and pending buttons gets added.
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/26.png?raw=true)
 
 •	After we click on the pending button, the status changes to true and the complete button gets added, by hiding the pending button. I have done this by using the structural directive *ngIf.
 •	To show all the added tasks I have used the ‘*ngFor’ template directive, so the loop gets repeated for the required number of times as data availabililty.
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/27.png?raw=true)
  
 
 •	Here I have clicked on the delete button, which deleted the task 1.
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/28.png?raw=true)
 
  
 2.Countdown Timer: Develop a basic countdown timer application using Angular (not AngularJS) elements. The objective of Countdown Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user entered event.
@@ -157,13 +147,13 @@ If possible, combine both the To-do and Countdown Timer in a single application.
 •	Have used the method setInterval() to call this function for every 1000 milliseconds which is for every one minute.
 •	We assigning the result of the setInterval() to a variable interval, so that we can clear the interval on click of the stop button.
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/24.png?raw=true)
 
 •	On click of the start button, the timer starts and counts down for every second.
 •	I have combined both the countDownTimer and the to-do list in a single application.
 
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/29.png?raw=true)
 
 
 
