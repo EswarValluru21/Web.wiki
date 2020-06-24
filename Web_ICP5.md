@@ -19,7 +19,7 @@ Angular (components, string interpolation, property binding, event, and two-way 
 
 
 •	The application to be developed is to-do list using angular.<br>
-•	As any to-do list object contains the id, its content, and the status whether it is pending or complete, to denote that we have taken it as Boolean.<br>
+•	As any to-do list object contains the id, its content, and the status whether it is pending or complete, to denote that we have taken it as <b>Boolean.</b><br>
 •	So, I have created a class for that as ITEM, and have used the keyword <b>‘export’</b> so that I can export this class to any other ts file and use it by importing.<br>
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/1.png?raw=true)
