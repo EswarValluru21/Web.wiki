@@ -22,6 +22,7 @@ In Class Programming (ICP):
 •	As any to-do list object contains the id, its content, and the status whether it is pending or complete, to denote that we have taken it as Boolean.
 •	So, I have created a class for that as ITEM, and have used the keyword ‘export’ so that I can export this class to any other ts file and use it by importing.
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/1.png?raw=true)
  
 
 •	This is the main app.component.ts file, I have not created any component but have used the default module and component.
@@ -29,7 +30,7 @@ In Class Programming (ICP):
 •	The selector is ‘app-root’, which we must use it as the tag to load the app component’s html. So, I have used it as a tag in the index.html.
 •	Next, I have declared few variables to be used in the upcoming functionality.
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/10.png?raw=true)
 
 
 •	Then I have created an items array of type Item, which we have imported.
@@ -39,14 +40,14 @@ In Class Programming (ICP):
 •	 The function deleteItem() is called on click of the delete button, to delete the task from the list, which in turn calls a service method – deleteItem().
 •	Next is the countDownTimer() function is for the countdown timer, which is the second task, which will be covered in the next section.
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/11.png?raw=true)
 
 •	The function pauseTimer() will also be explained in the next section.
 •	The function completeItem() is used to change the status of the task in the list. I have used the method of the service to define this functionality.
 •	The function pendingItem() is used to change the status of the task in the list. I have used the method of the service to define this functionality.
 •	These are the total functions I have used to complete the whole to-do list functionality.
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/12.png?raw=true)
  
 
 •	This is the service I have been discussing about for all the functionalities of the to-do list.
@@ -56,12 +57,14 @@ In Class Programming (ICP):
 •	Next, we push the newly added task to the todoList array and increment the count.
 •	At last, I return the updated list.
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/13.png?raw=true)
 
 
 •	The function deleteItem() takes the itemId as input parameter and verifies whether that id is present in the list.
 •	If it is present, we delete that item using the function splice and return the updated list.
 •	The function completeItem() changes the status of the item to true and returns the updated list.
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/14.png?raw=true)
 
  
 •	The below shown is the app.component.html, which gets loaded in the index.html using the tag <app-root>.
@@ -70,6 +73,7 @@ In Class Programming (ICP):
 •	ngSubmit is another directive which calls the given function on the submission of the form.
 
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/15.png?raw=true)
 
 
 •	The last div will display the newly added tasks to the list.
@@ -79,6 +83,7 @@ In Class Programming (ICP):
 •	I have used the structural directive ‘*ngIf’ to show and hide the complete and pending buttons.
 •	To display the tasks I have used ‘ngFor’ – a built in template directive.
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/16.png?raw=true)
 
  
 •	All the below screens show the css that I have used for designing the screen.
@@ -86,7 +91,21 @@ In Class Programming (ICP):
 •	Have used border-radius to curve the corners of the button or the border.
 •	Instead of the bold tag I have used the css such as font-weight.
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/17.png?raw=true)
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/18.png?raw=true)
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/19.png?raw=true)
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/20.png?raw=true)
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/21.png?raw=true)
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/22.png?raw=true)
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/23.png?raw=true)
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/24.png?raw=true)
  
 
  
