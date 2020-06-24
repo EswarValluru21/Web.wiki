@@ -83,15 +83,13 @@ In Class Programming (ICP):
 •	I have used the structural directive ‘*ngIf’ to show and hide the complete and pending buttons.
 •	To display the tasks I have used ‘ngFor’ – a built in template directive.
 
-![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/8.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/9.png?raw=true)
 
  
 •	All the below screens show the css that I have used for designing the screen.
 •	To override some of the css properties I have used ‘!important’.
 •	Have used border-radius to curve the corners of the button or the border.
 •	Instead of the bold tag I have used the css such as font-weight.
-
-![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/9.png?raw=true)
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/10.png?raw=true)
 
@@ -106,20 +104,8 @@ In Class Programming (ICP):
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/15.png?raw=true)
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/16.png?raw=true)
- 
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/17.png?raw=true)
  
 
 •	The below screen depicts the main html page with all the designing. 
@@ -153,7 +139,7 @@ In Class Programming (ICP):
 
  
 
-•	Here I have clicked on the delete button, which deleted the tsk 1.
+•	Here I have clicked on the delete button, which deleted the task 1.
 
 
  
@@ -164,7 +150,7 @@ If possible, combine both the To-do and Countdown Timer in a single application.
 •	And also a button to start the timer.
 •	Used the ngdirective ngSubmit to call a function on form submission.
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP5/Web_Lesson5/Screenshots/8.png?raw=true)
  
 
 •	This is the function countDownTimer() which is used to display the days, hours, minutes and seconds by first calculating the difference between the given future date and the present date and time.
