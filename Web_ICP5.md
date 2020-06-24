@@ -136,7 +136,7 @@ Angular (components, string interpolation, property binding, event, and two-way 
 <b>2.Countdown Timer:</b> Develop a basic countdown timer application using Angular (not AngularJS) elements. The objective of Countdown Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user entered event.<br>
 If possible, combine both the To-do and Countdown Timer in a single application.<br>
 
-•	This is the second form in the screen, which displays the <b>days, hours, minutes and seconds using the <b>‘string interpolation’ concept ‘{{}}’</b>.<br>
+•	This is the second form in the screen, which displays the <b>days, hours, minutes and seconds using the <b>‘string interpolation’ concept ‘{{}}’.</b><br>
 •	And also a button to start the timer.<br>
 •	Used the <b>ngdirective ngSubmit</b> to call a function on form submission.<br>
 
