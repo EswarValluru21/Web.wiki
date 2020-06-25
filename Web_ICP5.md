@@ -2,7 +2,7 @@
 		-<b>ESWAR VALLURU-41</b><br>
  
 <b>Lesson Overview:</b> <br>
-In this lesson, we are going to discuss.The importance of Angular and elements of Angular (components, string interpolation, property binding, event, and two-way data binding, NgModules, and directives)<br><br>
+In this lesson, we discussed the importance of Angular and elements of Angular (components, string interpolation, property binding, event, and two-way data binding, NgModules, and directives)<br><br>
 
 
 <b>Use Case Description:</b> <br>
