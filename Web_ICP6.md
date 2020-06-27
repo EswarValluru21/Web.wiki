@@ -76,7 +76,7 @@ There is no limit on details and creativity. You can add as many details as you 
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/7.png?raw=true) 
 
 •	<b>ngOnInit</b> calls the <b>getCurrentLocation</b> of <b>geolocation</b>, which takes the current position and returns the longitude and latitude coordinates.<br>
-•	I got the recipe name and place name by using <b>nativeElement.value.<br>
+•	I got the recipe name and place name by using <b>nativeElement.value.</b><br>
 •	Then I have checked whether the value of the recipe name and the place name is null by using if conditional statement.<br>
 •	If these values are not null, then the condition gets passed and makes the api calls.<br>
 
