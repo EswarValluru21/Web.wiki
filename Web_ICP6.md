@@ -9,7 +9,7 @@ Wikipedia Viewer: A sample webpage which will extract data from Wikipedia and di
 
 <b>Programming elements:</b><br> Angular (routers, services, HTTP and RESTful APIs)<br><br>
 
-<b>In Class Programming (ICP):<br>
+<b>In Class Programming (ICP):</b><br>
 There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page. <br>
 1. Create an application in Angular which displays nearby restaurants (Hint: Use Foursquare API)<br>
 2. Create an application in Angular which displays recipes (Hint: Use EDAMAM API).<br><br>
