@@ -21,7 +21,7 @@ There is no limit on details and creativity. You can add as many details as you 
 •	Lastly there is a submit button to submit the form.
 
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/1.png?raw=true)
 
 
 •	Below is the header component’s html page. The header mainly has the nav bar which contains the heading or the app name. The routerLink has the ‘/’ which redirects to the default home page.
@@ -29,21 +29,22 @@ There is no limit on details and creativity. You can add as many details as you 
 •	The nav bar has three such links – one is for home page, second one is for the search recipe and the last one is for contact us.
 •	Even for these tabs in the header, I have used the bootstrap icons such as fa-home, fa-search, fa-phone.
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/2.png?raw=true)
 
 •	The app-routing module contains all the paths and their corresponding components.
 •	The routerLink previously mentioned refers the app-routing module and check which component is to be loaded when the corresponding path appears in the URL.
 •	‘’ represents the default path. If there is nothing specified then default component loaded would be home component.
 •	To use all these components, I need to import them, which I have done.
  
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/3.png?raw=true)
 
 •	This is the main search-recipe component’s html, which has a form.
 •	The form contains two input fields which would allows the user to enter the recipe name and the place.
 •	After supplying the values to these two fields, there is a submit button.
 •	On click of this Hit Me button, there two api calls that will be happening by calling the method getVenues().
 
- 
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/4.png?raw=true) 
 
 •	The div with class container has a ng directive *ngIf which checks whether there is some value in the variable recipeList or not.
 •	Only if there is some value in recipeList only then the content in the div gets displayed else the whole div will just be hidden.
@@ -54,13 +55,16 @@ There is no limit on details and creativity. You can add as many details as you 
 •	The paragraph tag contains the source from which the api is taking the recipe.
 •	The div also displays the icon image beside all the above details.
 
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/5.png?raw=true)
  
 
 •	The second column has the data from forsquare api call. The heading contains the name of the venue followed by the formatted address.
 •	The anchor tag below that calls the maps of google by passing the formatted address as the query parameters. So that if we click on this link or image the user gets redirected to the google maps and the map to the venue from the current location.
 •	The div also displays the google maps icon at the corner.
 
- 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/6.png?raw=true) 
+
 
 •	The below code displays all the client keys, app Id, app key and secret client.
 •	First we need to signup for both the apis and create an application in each api site. Then we get all the required unique information that is to be passed as query parameters.
@@ -68,13 +72,16 @@ There is no limit on details and creativity. You can add as many details as you 
 •	The constructor has the httpClient, which gets initiated in load of the page.
 •	I have used @ViewChild to access the child components values. It returns the first element that matches the given component.
 
- 
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/7.png?raw=true) 
 
 •	ngOnInit calls the getCurrentLocation of geolocation, which takes the current position and returns the longitude and latitude coordinates.
 •	I got the recipe name and place name by using nativeElement.value.
 •	Then I have checked whether the value of the recipe name and the place name is null by using if conditional statement.
 •	If these values are not null, then the condition gets passed and makes the api calls.
 
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/8.png?raw=true)
  
 
 •	The first api call is the call to foursquare api, which takes the clientId, client secret, latitude, longitude, radius, recipe name and place name as the query parameters.
@@ -84,38 +91,47 @@ There is no limit on details and creativity. You can add as many details as you 
 •	Then we call the http get method followed with subscribe callback which receives the response or data as an object.
 •	Then I have assigned the hits in the response object to the recipeList, which is later used to display the values in the view.
 
- 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/9.png?raw=true) 
+
 
 •	The below is the CSS that I haved used for the button – to remove the default style and apply a desired style.
 •	I have changed the default white color of the bootstrap icons and have changed to black color.
 •	To increase the size of the icon, we need to increase the font-size.
 •	I have used top and left to position the icon correctly at the right end of the input box.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/10.png?raw=true)
 
 
 •	For the panel body, I have fixed the height and given the overflow as auto, so that when we get more values rather than scrolling the whole screen, we can just scroll the content in the div which enhances the look and feel of the application.
 •	And the input field also is given some border-radius to have the curved edge.
 
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/11.png?raw=true)
  
 •	This is the default screen the home screen that appears as soon as we launch the application.
 •	It just displays about the site and gives a input box to enable the user to give his/her email address to subscribe.
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/12.png?raw=true)
 
 •	This is the search recipe screen. If you click on the search icon in the header, the user gets navigated to this screen.
 •	This screen just displays two input boxes for the recipe name and the place with a Hit Me submit button to make the api calls.
  
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/13.png?raw=true)
+
 •	Now you can give a recipe name and place name. Here I have chicken as recipe name and Kansas city as place.
 •	After giving these inputs, click on Hit Me button.
 •	Then the recipe lists gets appeared in the left div and the places that contains that particular recipe gets displayed in the right div.
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/14.png?raw=true)
 
 •	If you click on the links that are displayed below the recipe name, then you get redirected to that particular site which contains all the required ingredients and also the directions.
 •	It also displays the total time taken to complete the procedure, ratings and how many people does it serve.
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/15.png?raw=true)
+
  
 •	If you click on the map image in the right div, it takes us to google maps and shows the destination map from the current location.
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/16.png?raw=true)
  
