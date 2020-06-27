@@ -60,7 +60,7 @@ There is no limit on details and creativity. You can add as many details as you 
  
 
 •	The second column has the data from <b>forsquare api</b> call. The heading contains the name of the venue followed by the <b>formatted address</b>.<br>
-•	The anchor tag below that calls the maps of google by passing the formatted address as the <b>query parameters. So that if we click on this link or image the user gets redirected to the google maps and the map to the venue from the current location.<br>
+•	The anchor tag below that calls the maps of google by passing the formatted address as the <b>query parameters</b>. So that if we click on this link or image the user gets redirected to the google maps and the map to the venue from the current location.<br>
 •	The div also displays the google maps icon at the corner.<br>
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Web_ICP6/Web_Lesson6/Screenshots/6.png?raw=true) 
