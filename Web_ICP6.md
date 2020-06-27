@@ -17,7 +17,7 @@ There is no limit on details and creativity. You can add as many details as you 
 •	This application has three components –<b> HomeComponent, HeaderComponent and Search-RecipeComponent.</b><br>
 •	All these components are in app module.<br>
 •	Home Component html has just some data and an input field to let the user enter the email id for the subscription.<br>
-•	It is just a static page. For the input field I have used the <b>bootstrap icon- envelope icon to just let the user to know what he must enter.v
+•	It is just a static page. For the input field I have used the <b>bootstrap icon- envelope icon</b> to just let the user to know what he must enter.v
 •	Lastly there is a submit button to submit the form.<br>
 
 
