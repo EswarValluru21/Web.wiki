@@ -95,7 +95,7 @@ Solo Friendly</b> – Tourist Guide is the de rigueur for all the travel lovers 
 
 <b>Database:</b><br>
 MongoDB showing the registered user details<br>
-•	The ‘users’ is a collection in the ‘tourist-guide’ database.<br>
+•	The ‘users’ is a collection in the <b>‘tourist-guide’</b> database.<br>
  
 •	The users database consists of the details of the users who ever registers.<br>
 
@@ -103,24 +103,24 @@ MongoDB showing the registered user details<br>
 
 <b>Source code:</b><br>
 •	The login-component.html is the page which is for the login page of the application.<br>
-•	Fa-fa-user ,fa-fa-lock , the font awesome icons are the icons for username and password.<br>
-•	[routerLink]=[‘/users’]  shows the redirection from login to registration page when ever the user clicks on New user button.<br>
+•	<b>Fa-fa-user ,fa-fa-lock</b> , the font awesome icons are the icons for username and password.<br>
+•	<b>[routerLink]=[‘/users’] </b> shows the redirection from login to registration page when ever the user clicks on New user button.<br>
  
 •	The following code snippet is login-component.ts.<br>
-•	ngOnInit() is the function which is initiated when the user is on login page. For the username and password to indicate that the fields are important and requires . the validators.required is written.<br>
-•	onFormSubmit() is the method that is called when the user clicks on login button after entering username and password.<br>
+•	<b>ngOnInit()</b> is the function which is initiated when the user is on login page. For the username and password to indicate that the fields are important and requires . the validators.required is written.<br>
+•	<b>onFormSubmit()</b> is the method that is called when the user clicks on login button after entering username and password.<br>
  
 •	The following code snippet is registration-component.html.<br>
 
  
 •	The following code snippet is registration-component.ts.<br>
 •	All the variables are initialized to null and if the user did not enter any details then the database will not allow the user to insert and undefined object . So we initialize it to an empty string.<br>
-•	The onFormSubmit () function is called when the user clicks on sign up button,the postUser method is used to insert the data from the form to the database. So first the api.service’s method postUser gets called by sending the form data as the input data.<br>
+•	The <b>onFormSubmit ()</b> function is called when the user clicks on sign up button,the postUser method is used to insert the data from the form to the database. So first the api.service’s method postUser gets called by sending the form data as the input data.<br>
 
  
 
 •	The below code is the tourist-guide html, which has a input text box that takes the city name as input along with a hit me button.<br>
-•	Then contains the div with cards that display the places of interest by using the ngFor loop.<br>
+•	Then contains the div with cards that display the places of interest by using the <b>ngFor</b> loop.<br>
  
 •	The reviewsDiv displays the reviews of a particular place along with the image of that place.<br>
 •	These details gets displayed only if the user clicks on the name of the place.<br>
