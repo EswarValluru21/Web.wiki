@@ -49,7 +49,7 @@ User Interface/ Working Screens:
 
 
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/1.png?raw=true)
 
 
 
@@ -59,7 +59,7 @@ User Interface/ Working Screens:
 •	If user is a new user then the button New user is for registration.
  
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/2.png?raw=true)
 
 
 
@@ -70,7 +70,7 @@ User Interface/ Working Screens:
  
 
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/3.png?raw=true)
 
 
 
