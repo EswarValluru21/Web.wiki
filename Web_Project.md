@@ -1,27 +1,27 @@
  
-WEB/ MOBILE PROGRAMMING<br>
-CSEE 5590-0003<br>
-(Summer 2020)<br>
-Web – Exam<br>
+<b>WEB/ MOBILE PROGRAMMING</b><br>
+<b>CSEE 5590-0003</b><br>
+<b>(Summer 2020)</b><br>
+<b>Web – Exam</b><br>
 
-TOURIST GUIDE<br>
+<b>TOURIST GUIDE</b><br>
 
-Team: <br>
+<b>Team: </b><br>
 Vishnu Vardhan Manne (22)<br>
 Eswar Valluru (41)<br>
 Sai Jaswanth Gattidi (15)<br>
 Vandith Thotla (40)<br>
 
-Department of Computer Science <br>
-University of Missouri - Kansas City<br>
-Introduction:<br>
-Solo Friendly – Tourist Guide is the de rigueur for all the travel lovers out there.  A Simple Web application to find out all the attractions and tourism spots in any place/City/State across the world. The user can just sit at home and can plan their journey by not just looking at the top tourist spots but also the reviews and images contributed by other travelers.  <br><br> 
-Objectives:<br>
+<b>Department of Computer Science</b> <br>
+<b>University of Missouri - Kansas City</b><br>
+<b>Introduction:</b><br>
+Solo Friendly</b> – Tourist Guide is the de rigueur for all the travel lovers out there.  A Simple Web application to find out all the attractions and tourism spots in any place/City/State across the world. The user can just sit at home and can plan their journey by not just looking at the top tourist spots but also the reviews and images contributed by other travelers.  <br><br> 
+<b>Objectives:</b><br>
 •	To develop a MEAN Stack Application for Tourism Guide.<br>
 •	In this the user can acquire all the tourist places in a particular area of interest all around the world.<br>
 •	Also, the user will be provided with reviews and images for that specific tourist place selected. <br>
 •	As the user needs to Signup initially, to store all the User Credentials we are using the database MongoDB. <br> <br>
-Technologies Used:<br>
+<b>Technologies Used:</b><br>
 •	WebStorm (Platform)<br>
 •	MongoDB (Database)<br>
 •	Angular (Front-end)<br>
@@ -30,20 +30,20 @@ Technologies Used:<br>
 •	JavaScript<br>
 •	Google Application Programming Interface (Back-end Services)<br><br>
 
-Workflow/ Architecture:<br>
-Client- side Workflow:<br>
+<b>Workflow/ Architecture:</b><br>
+<b>Client- side Workflow:</b><br>
 •	Initially, the user is required to Sign-up and create an account if they are the first-time user to our web application.<br>
 •	Once creating an account, the user can login using their credentials and thereby entered into the Dashboard.<br>
 •	In the dashboard, user can search for the desired place where they are willing to plan their vacation.<br>
 •	All the tourist places and top attractions of the place are displayed for them. <br>
 •	Reviews along with images contributed by others can also be viewed for any specific tourist spots.<br>
 •	Apart from these functionalities, we have also added a ‘home-page’ where the user can subscribe to our newsletter, also a ‘Contact us’ page to display our details. <br><br>
- Server-side Workflow:<br>
+ <b>Server-side Workflow:</b><br>
 •	In this project, we have used Angular as the platform to develop our web application Tourist Guide, and HTML/ CSS for the user interface.<br>
 •	Also, we have used APIs such as Pixabay API (for images), Google API Place (for getting places of our interest), and Google API Place Details (for reviews).<br>
 •	When the user creates the account, all the details/ credentials are stored in the database, here we have used MongoDB as the database.<br>
 •	Authorized users can only login to the web application i.e., the credentials stored in the database need to match the login details.<br><br>
-User Interface/ Working Screens:<br>
+<b>User Interface/ Working Screens:</b><br>
 •	This is our Home Screen and when ever the user visits Solo Friendly ,this is the first page the encounter.<br>
  
 
@@ -93,7 +93,7 @@ User Interface/ Working Screens:<br>
  
 
 
-Database:<br>
+<b>Database:</b><br>
 MongoDB showing the registered user details<br>
 •	The ‘users’ is a collection in the ‘tourist-guide’ database.<br>
  
@@ -101,7 +101,7 @@ MongoDB showing the registered user details<br>
 
  
 
-Source code:
+<b>Source code:</b><br>
 •	The login-component.html is the page which is for the login page of the application.<br>
 •	Fa-fa-user ,fa-fa-lock , the font awesome icons are the icons for username and password.<br>
 •	[routerLink]=[‘/users’]  shows the redirection from login to registration page when ever the user clicks on New user button.<br>
@@ -163,15 +163,15 @@ Source code:
 
 
 
-Contribution:<br>
+<b>Contribution:</b><br>
 Vishnu Vardhan Manne – 25% <br>
 Eswar Valluru – 25%<br>
 Sai Jaswanth Gattidi – 25%<br>
 Vandith Thotla – 25%<br><br>
-Challenges/ Issues:<br>
+<b>Challenges/ Issues:</b><br>
 •	The biggest challenges that we faced is the database connection, as we have done it from the scratch.<br>
 •	Also getting and displaying the required data from the api call. The value of one api call is the input for the other api call. So while retrieving these values and sending that to the next api, we faced many issues which we fixed them.<br><br>
-References:<br>
+<b>References:</b><br>
 •	APIs:<br>
 •	Pixabay API (for images): <br>
 https://pixabay.com/api/docs/
@@ -181,5 +181,5 @@ Google API for Place<br>
 Google API for Place Details<br>
 
 •	https://www.researchgate.net/publication/221149762_Developing_a_Location_Based_Tourist_Guide_Application<br><br>
-Conclusion:<br>
+<b>Conclusion:</b><br>
 Thus, we have developed a Web Application for Tourist Guide using MEAN Stack and APIs. By using this application, the user can view all the attractions and famous places in any searched area along with reviews and images for them. This project can be further improved by implementing all the nearby restaurants, hotels, cab services to make the application more effective for all the tourists out there.  
