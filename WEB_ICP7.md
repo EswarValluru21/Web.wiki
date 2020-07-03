@@ -54,7 +54,7 @@ In the above use case, implement update and delete functionality (user should ab
 •	On the landing page if you click on any book then the book-edit page gets displayed.<br>
 •	The form would get populated with the values of the book that you have selected.<br>
 •	We can edit the fields we wish to and click on save button which updates the <b>document in the database.<br>
-•	Here we have edited the publisher field from <b>reddit to Watson.<br>
+•	Here we have edited the publisher field from <b>reddit to Watson.</b><br>
 
 ![](https://github.com/EswarValluru21/Web/blob/master/WebIcp7/Screenshots/Screenshot%20(428).png?raw=true)
 
