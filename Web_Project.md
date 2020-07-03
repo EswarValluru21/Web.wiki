@@ -76,91 +76,133 @@ Solo Friendly</b> – Tourist Guide is the de rigueur for all the travel lovers 
 
 •	Enter the username and password which are used while Signing up to login.<br>
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/4.png?raw=true)
+
 
 •	After login success, the user will be able to see the following page which consists of a search field ,where the user needs to enter which place they are looking for.<br>
  
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/5.png?raw=true)
+
 •	If the user wants to search for places in California then they enters California in the search field and clicks on hit me button.<br>
 •	The following screenshot displays the lists of places in California.<br>
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/6.png?raw=true)
+
  
 •	If the user wants to know the reviews of a place among the list of places displayed, then click on any of the place.<br>
 •	The following snippet shows the reviews of a place.<br>
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/7.png?raw=true)
+
  
 •	This snippet also shows the reviews for another place.<br>
- 
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/8.png?raw=true) 
+
  
 •	The contact us icon on the header displays the details of the people who run the application.<br>
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/9.png?raw=true)
 
 
 <b>Database:</b><br>
 MongoDB showing the registered user details<br>
 •	The ‘users’ is a collection in the <b>‘tourist-guide’</b> database.<br>
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/10.png?raw=true)
  
 •	The users database consists of the details of the users who ever registers.<br>
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/11.png?raw=true)
  
 
 <b>Source code:</b><br>
 •	The login-component.html is the page which is for the login page of the application.<br>
 •	<b>Fa-fa-user ,fa-fa-lock</b> , the font awesome icons are the icons for username and password.<br>
 •	<b>[routerLink]=[‘/users’] </b> shows the redirection from login to registration page when ever the user clicks on New user button.<br>
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/12.png?raw=true)
  
 •	The following code snippet is login-component.ts.<br>
 •	<b>ngOnInit()</b> is the function which is initiated when the user is on login page. For the username and password to indicate that the fields are important and requires . the validators.required is written.<br>
 •	<b>onFormSubmit()</b> is the method that is called when the user clicks on login button after entering username and password.<br>
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/13.png?raw=true)
  
 •	The following code snippet is registration-component.html.<br>
 
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/14.png?raw=true)
  
 •	The following code snippet is registration-component.ts.<br>
 •	All the variables are initialized to null and if the user did not enter any details then the database will not allow the user to insert and undefined object . So we initialize it to an empty string.<br>
 •	The <b>onFormSubmit ()</b> function is called when the user clicks on sign up button,the postUser method is used to insert the data from the form to the database. So first the api.service’s method postUser gets called by sending the form data as the input data.<br>
 
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/15.png?raw=true)
  
 
 •	The below code is the tourist-guide html, which has a input text box that takes the city name as input along with a hit me button.<br>
 •	Then contains the div with cards that display the places of interest by using the <b>ngFor</b> loop.<br>
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/16.png?raw=true)
  
 •	The reviewsDiv displays the reviews of a particular place along with the image of that place.<br>
 •	These details gets displayed only if the user clicks on the name of the place.<br>
 
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/17.png?raw=true)
  
 •	The file tourist-guide ts first has the variables that are used in the later part of the code.<br>
 •	In the constructor we have used local storage to get the name of the user logged in and display that in the header.<br>
 •	In ngOnInit we are initializing the form.<br>
  
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/18.png?raw=true)
+
 •	getTouristPlaces is the method that calls the googleapi by sending the placename which is the user entered city as query parameter and json is returned, which we use to display the details in the html file.<br>
 •	getPhotos is the method that is used to call an api pixabay that takes the placename as input and returns the photos associated with it. We displayed these images in the html page on click of that particular name.<br>
 •	getReviews method calls another googleapi which takes the placeId as input and sends this as a query parameter to the api which in turn returns the json object. Which we have used to display the reviews on click of that place of interest.<br>
 
  
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/19.png?raw=true)
+
 •	The contact-component.html is used to display the contact support for the users.<br>
  
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/20.png?raw=true)
 
 •	App-routing module has all the routes we use in the entire application.<br>
 •	If there is any route missing, then that component does not get loaded while browsing the application.<br>
 
- 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/21.png?raw=true) 
+
 
 •	This is the api.service which has two methods getUser and postUser which in turn call the user.js of the routes so that the application connects with the database.<br>
 •	Before calling, it gives the correct route of the method.<br>
 
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/22.png?raw=true)
  
 
 •	App.js is the main file which is used to connect the application with the database.<br>
 •	It is the express file, which binds the application and the database.<br>
 •	The apiRouter gives which file is to be routed to perform the database operations.<br>
 
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/23.png?raw=true)
  
 •	User.js is the database schema with the collection name as User and the following are the fields in the collection or document.<br>
+
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/24.png?raw=true)
  
 •	This file contains the main database methods that connect with the database and perform the needed operation.<br>
 •	The code gets redirected to this file by referring the apiRouter in the app.js file.<br>
 
  
-
+![](https://github.com/EswarValluru21/Web/blob/master/Web_Project/Tourist_Guide/webproject%20screenshots/25.png?raw=true)
 
 
 <b>Contribution:</b><br>
