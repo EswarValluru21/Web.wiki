@@ -44,13 +44,15 @@ c.When clicked on 'LOGIN' button, the screen should navigate to welcome screen i
 d.Create the 'LOGOUT' button in welcome screen
 e.When clicked on ‘LOGOUT’ button, the screen should navigate to login screen 
 
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m1.png?raw=true)
+
 •	Manifest.xml is the must have file in every app project.
 •	The package name which we have given should match with the code’s namespace.
 •	The components of the app will have all the services, activities, content providers and broadcast receivers.
 
  
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m2.png?raw=true)
 
 
 
@@ -63,7 +65,7 @@ e.When clicked on ‘LOGOUT’ button, the screen should navigate to login scree
  
 
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m3.png?raw=true)
 
 
 
@@ -75,7 +77,7 @@ e.When clicked on ‘LOGOUT’ button, the screen should navigate to login scree
 •	Here we are loading that with the login activity.
 
  
-
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m4.png?raw=true)
 
 
 
@@ -85,6 +87,7 @@ e.When clicked on ‘LOGOUT’ button, the screen should navigate to login scree
 •	If there are no attempts left I am disabling the button.
  
 
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m5.png?raw=true)
 
 
 •	The login activity is extending the class AppCompactActivity which will ask us to override the onCreate method.
@@ -92,24 +95,32 @@ e.When clicked on ‘LOGOUT’ button, the screen should navigate to login scree
 •	If you click on the logout out button, the control will pass to setOnClickListener which will load the startActivity method with the MainActivity class.
  
 
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m6.png?raw=true)
+
+
 •	This is the login xml, which has a message that displays that the login is successful and also a button for logout.
 •	All the other attributes decide the position of these elements.
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m7.png?raw=true)
  
 •	The logout class just contains the setContentView method which just loads which UI page is to be displayed.
 •	
  
-
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m8.png?raw=true)
 
 
 •	This is the main page which contains the background image, the heading, the text box for username and password.
 •	With two buttons, one for login and the other for cancel.
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m9.png?raw=true)
  
 •	The you need to enter the credentials.
 •	After entering the credentials, click on the login button.
 •	If the credentials are correct it navigates to the next page else it displays the number of attempts left.
 
 
-
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m10.png?raw=true)
  
 
 
