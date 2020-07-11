@@ -1,24 +1,24 @@
-MOBILE_ICP1<br>
-Eswar Valluru
-41
+<b>MOBILE_ICP1</b><br>
+<b>Eswar Valluru
+41</b>
 <br>
  
-Mobile_Lesson1:<br> Developing simple login applications for Android<br><br>
+<b>Mobile_Lesson1:</b><br> Developing simple login applications for Android<br><br>
 
-Lesson Overview:<br>
+<b>Lesson Overview:</b><br>
 Android is a mobile platform/OS that uses a modified version of the Linux kernel. It was initially developed by Android Inc., a firm later purchased by Google. It allows developers to write managed code in the Java language, controlling the device via Google-developed Java libraries. Today, we will learn how to create, build, run and debug a program in AndroidStudio.<br><br>
 
 
-Use Case Description:<br>
+<b>Use Case Description:</b><br>
 Hello World program for AndroidOS<br><br>
 
 
-Programming Elements:<br>
+<b>Programming Elements:</b><br>
 Basics of Android (Activity)<br><br>
 
 
-In Class Programming:<br>
-Simple Login: <br>
+<b>In Class Programming:</b><br>
+<b>Simple Login: </b><br>
 Create a basic login application<br>
 Understand the starter code given for text view, button view and make a simple login application with the following requirements.<br>
  a.The main activity should look as below (make suitable changes tothe login app!).<br>
@@ -29,9 +29,9 @@ e.When clicked on ‘LOGOUT’ button, the screen should navigate to login scree
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m1.png?raw=true)
 
-•	Manifest.xml is the must have file in every app project.<br>
-•	The package name which we have given should match with the code’s namespace.<br>
-•	The components of the app will have all the services, activities, content providers and broadcast receivers.<br>
+•	<b>Manifest.xml</b> is the must have file in every app project.<br>
+•	The <b>package name which we have given should match with the code’s namespace</b>.<br>
+•	The components of the app will have all the <b>services, activities, content providers and broadcast receivers.</b><br>
 
  
 
@@ -40,11 +40,11 @@ e.When clicked on ‘LOGOUT’ button, the screen should navigate to login scree
 
 
 •	The activity_main xml will have all the UI components.<br>
-•	Here I have used the Relative Layout.<br>
-•	Using the TextView I have displayed whatever text or label that is to be shown on the screen.<br>
-•	The EditText is used to display the text box.<br>
+•	Here I have used the <b>Relative Layout</b>.<br>
+•	Using the <b>TextView</b> I have displayed whatever text or label that is to be shown on the screen.<br>
+•	The <b>EditText</b> is used to display the text box.<br>
 •	All the attributes help to position the element correctly on the screen.<br>
-•	Hint is used to display the placeholder.<br>
+•	<b>Hint</b> is used to display the placeholder.<br>
  
 
 
@@ -52,11 +52,11 @@ e.When clicked on ‘LOGOUT’ button, the screen should navigate to login scree
 
 
 
-•	The mainActivity class extends the activity class, so we need to override the onCreate method.<br>
-•	In onCreate method, I have used findViewById which finds the view from the layout resource file that is attached with the current activity.<br>
-•	setOnClickListener is the most commonly used method, which would link the listener with the required attributes.<br>
+•	The <b>mainActivity class extends the activity class</b>, so we need to override the onCreate method.<br>
+•	In <b>onCreate method</b>, I have used <b>findViewById</b> which finds the view from the layout resource file that is attached with the current activity.<br>
+•	<b>setOnClickListener</b> is the most commonly used method, which would link the listener with the required attributes.<br>
 •	In this I am checking whether the username and password are admin.<br>
-•	startActivity is used to start a new activity which will be placed on the top of the activity stack.<br>
+•	<b>startActivity</b> is used to start a new activity which will be placed on the top of the activity stack.<br>
 •	Here we are loading that with the login activity.<br>
 
  
@@ -64,18 +64,18 @@ e.When clicked on ‘LOGOUT’ button, the screen should navigate to login scree
 
 
 
-•	If the username and password does not match with admin, then we display a message using toast that they are wrong credentials. As I have used toast it displays the message as a blink.<br>
-•	Here I am even setting the background color to red, visibility to visible.<br>
+•	If the username and password does not match with admin, then we display a message using toast that they are wrong credentials. As I have used <b>toast</b> it displays the message as a blink.<br>
+•	Here I am even setting the <b>background color to red, visibility to visible.</b><br>
 •	Also I am displaying the number of attempts left to try again.<br>
-•	If there are no attempts left I am disabling the button.<br>
+•	If there are <b>no attempts left I am disabling the button</b>.<br>
  
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m5.png?raw=true)
 
 
-•	The login activity is extending the class AppCompactActivity which will ask us to override the onCreate method.<br>
+•	The login activity is extending the class <b>AppCompactActivity</b> which will ask us to override the onCreate method.<br>
 •	Here I have written the code for logout.<br>
-•	If you click on the logout out button, the control will pass to setOnClickListener which will load the startActivity method with the MainActivity class.<br>
+•	If you click on the logout out button, the control will pass to <b>setOnClickListener</b> which will load the <b>startActivity</b> method with the MainActivity class.<br>
  
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m6.png?raw=true)
@@ -87,8 +87,8 @@ e.When clicked on ‘LOGOUT’ button, the screen should navigate to login scree
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m7.png?raw=true)
  
-•	The logout class just contains the setContentView method which just loads which UI page is to be displayed.<br>
-•	
+•	The logout class just contains the <b>setContentView</b> method which just loads which UI page is to be displayed.<br>
+
  
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP1/ScreenShots/m8.png?raw=true)
 
