@@ -1,6 +1,6 @@
 <b>MOBILE ICP 2</b><br>
 <b>Eswar Valluru-41 </b><br>
-Mobile_Lesson2:</b> <br>Developing food ordering applications for android<br><br>
+<b>Mobile_Lesson2:</b> <br>Developing food ordering applications for android<br><br>
 
 <b>Lesson Overview:</b><br>
 In this lesson, we are going to discuss some basics of Android by working on layouts, views, and intents thereby getting familiarized with the management system. Some elements of Java language are also revisited through ICP.<br><br>
