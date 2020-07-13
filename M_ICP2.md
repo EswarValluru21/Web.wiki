@@ -1,21 +1,21 @@
-MOBILE ICP 2<br>
-Eswar Valluru-41 <br>
-Mobile_Lesson2: <br>Developing food ordering applications for android<br><br>
+<b>MOBILE ICP 2</b><br>
+<b>Eswar Valluru-41 </b><br>
+Mobile_Lesson2:</b> <br>Developing food ordering applications for android<br><br>
 
-Lesson Overview:<br>
+<b>Lesson Overview:</b><br>
 In this lesson, we are going to discuss some basics of Android by working on layouts, views, and intents thereby getting familiarized with the management system. Some elements of Java language are also revisited through ICP.<br><br>
 
-Use Case Description:<br>
+<b>Use Case Description:</b><br>
 My Coffee: Coffee ordering app<br><br>
 
-Programming Elements:<br>
+<b>Programming Elements:</b><br>
 Basics of Android (Layouts, Views and Intents)<br><br>
 
-Source Code:<br>
+<b>Source Code:</b><br>
 https://umkc.box.com/s/ozrztfw97yhvtf549cdlihjsjbhj3n2a<br><br>
 
-In Class Programming:<br>
-My Pizza: Pizza ordering app<br>
+<b>In Class Programming:</b><br>
+<b>My Pizza: Pizza ordering app</b><br>
 1.Understand the starter code given for ordering coffee and make a simple mobile application to order a pizza with the following requirements. <br>
 
 a.	The main activity should look as below (make suitable changes for pizza ordering app!).<br>
@@ -32,9 +32,9 @@ f.	When clicked on 'ORDER' button, an option to send an email with the summary o
 Note:<br>
 Use Image, Button, Spinner, Checkbox, Radio Views and Relative/Linear Layouts for completing the task. And include appropriate icon for the app<br>
 
-•	The mainActivity class extends the activity class, so we need to override the onCreate method.<br>
-•	In onCreate method, I have used the setContentView method which just loads the main activity, which is to be displayed.<br>
-•	The method orderPizza will load the startActivity method with the Order_Pizza class<br>
+•	The <b>mainActivity</b> class extends the activity class, so we need to override the onCreate method.<br>
+•	In <b>onCreate</b> method, I have used the <b>setContentView </b>method which just loads the main activity, which is to be displayed.<br>
+•	The method <b>orderPizza</b> will load the <b>startActivity</b> method with the <b>Order_Pizza class</b><br>
 
 
 
@@ -43,48 +43,48 @@ Use Image, Button, Spinner, Checkbox, Radio Views and Relative/Linear Layouts fo
 
 
 
-•	The Order_Pizza class extends AppCompactActivity and implements AdapterView.OnItemSelectedListener for the spinner.<br>
+•	The Order_Pizza class extends <b>AppCompactActivity and implements AdapterView.OnItemSelectedListener for the spinner</b>.<br>
 •	Initialized and declared all the necessary variables.<br>
  
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP2/Screenshots/n2.png?raw=true)
 
-•	In onCreate method we are taking all the values of the items in the UI and also getting the value of the spinner with the help of adapter.<br>
+•	In onCreate method we are taking all the values of the items in the UI and also getting the value of the <b>spinner</b> with the help of adapter.<br>
 
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP2/Screenshots/n3.png?raw=true)
 
  
-•	fetchDetails method is used to get the items which the user has selected with the method .isChecked() and sending the values to calculate the price and to fetch the order summary.<br>
-•	orderPizzaMain method will send an email to the id we have entered.<br>
+•	<b>fetchDetails</b> method is used to get the items which the user has selected with the method <b>.isChecked()</b> and sending the values to calculate the price and to fetch the order summary.<br>
+•	<b>orderPizzaMain</b> method will send an email to the id we have entered.<br>
 
  
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP2/Screenshots/n4.png?raw=true)
 
 
 •	We are sending the order summary as a mail to the id we have mentioned.<br>
-•	fetchOrderSummary method is used to provide the whole summary which includes the total price and all the items that we have selected.<br>
-•	calculatePrice method is used to calculate the price of the total order depending on the items selected.<br>
+•	<b>fetchOrderSummary</b> method is used to provide the whole summary which includes the total price and all the items that we have selected.<br>
+•	<b>calculatePrice</b> method is used to calculate the price of the total order depending on the items selected.<br>
  
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP2/Screenshots/n5.png?raw=true)
 
 
-•	more method is called when the + button is clicked. It checks whether the quantity is less than 50, if it is less than 50 then the user is allowed to add the pizza, if the quantity is more than or equal to 50, then an error message will be displayed that the user is not allowed to order more than 49 pizzas.<br>
-•	less method is called when the - button is clicked. It checks whether the quantity is greater than 1, if it is greater than one the user is allowed to reduce the quantity, if the quantity is less than or equal to 1, then an error message will be displayed that the user should have a quantity of one to place an order.<br>
+•	<b>more</b> method is called when the <b>+</b> button is clicked. It checks whether the <b>quantity is less than 50</b>, if it is less than 50 then the user is allowed to add the pizza, if the quantity is more than or equal to 50, then an error message will be displayed that the user is not allowed to order more than 49 pizzas.<br>
+•	<b>less</b> method is called when the <b>-</b> button is clicked. It checks whether the <b>quantity is greater than 1</b>, if it is greater than one the user is allowed to reduce the quantity, if the quantity is less than or equal to 1, then an error message will be displayed that the user should have a quantity of one to place an order.<br>
 
  ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP2/Screenshots/n6.png?raw=true)
 
 
-•	onItemSelected method is used to display the item selected by using the toast.<br>
-•	Display method is used to display the quantity that the user has opted.<br>
+•	<b>onItemSelected</b> method is used to display the item selected by using the <b>toast</b>.<br>
+•	<b>Display</b> method is used to display the quantity that the user has opted.<br>
 
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP2/Screenshots/n7.png?raw=true)
  
-•	The Summart_Order class extends the AppCompactActivity.<br>
+•	The <b>Summary_Order</b> class extends the <b>AppCompactActivity</b>.<br>
 •	In onCreate method we are getting the summary of the pizza selected along with the total price and display it.<br>
-•	reDirectToOrderingPage method is used to return to the oder_pizza page by using the startActivity().<br>
+•	<b>reDirectToOrderingPage</b> method is used to return to the oder_pizza page by using the <b>startActivity()</b>.<br>
 
  ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP2/Screenshots/n8.png?raw=true)
 
@@ -94,8 +94,8 @@ Use Image, Button, Spinner, Checkbox, Radio Views and Relative/Linear Layouts fo
 
  ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP2/Screenshots/n9.png?raw=true)
 
-•	Pizza_order xml contains the spinner with the values such as chicken, pepperoni and so on.<br>
-•	Checkboxes to select the toppings such as peppers, onions, olives and tomatoes.<br>
+•	<b>Pizza_order xml contains the spinner</b> with the values such as <b>chicken, pepperoni and so on</b>.<br>
+•	<b>Checkboxes</b> to select the toppings such as <b>peppers, onions, olives and tomatoes</b>.<br>
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP2/Screenshots/n10.png?raw=true)
  
