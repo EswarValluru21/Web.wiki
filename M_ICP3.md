@@ -33,7 +33,7 @@ Earthquake Info App: Create a mobile application with the following requirements
 •	Then converting the stringBuilder to string and using it as jsonResponse.
 
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP3/Screenshots/a2.png?raw=true)
 
 
 
@@ -44,7 +44,7 @@ Earthquake Info App: Create a mobile application with the following requirements
 
 
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP3/Screenshots/a3.png?raw=true)
 
 
 
@@ -54,11 +54,15 @@ Earthquake Info App: Create a mobile application with the following requirements
 •	Now I have created an intent and have sent this intent to the startActivity method to launch a new activity.
 
  
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP3/Screenshots/a1.png?raw=true)
+
 
 
 •	The last TODO is to add internet permission. By using the uses-permission task I have added the internet permission.
 
  
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP3/Screenshots/a4.png?raw=true)
+
 
 •	The below shown screen is the landing page of my application. The Earthquake App is the heading of the application and below that is the list of the earthquakes.
 •	I have also added a background image for my application.
@@ -66,8 +70,10 @@ Earthquake Info App: Create a mobile application with the following requirements
 •	At the present point of time there is only one earthquake, so I only got one item in the list.
 
 
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP3/Screenshots/a5.png?raw=true)
 
 
 •	If we click on the earthquake item of the list in the previous screen, we will be redirected to the USGS site to get more information about that.
  
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP3/Screenshots/a6.png?raw=true)
