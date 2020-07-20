@@ -7,19 +7,19 @@ Mobile_Lesson4: Accessing the hardware components of the Androidsystem
 
 
 
-Lesson Overview:
+<b>Lesson Overview:</b>
 
 In this lesson, we will learn how to access the different components of the Android system such as the camera, location, and sensors. These can be incorporated in any apps to add more features in addition to apps that are built entirely on these components.
 
-Use Case Description:
+<b>Use Case Description:</b>
 
 Android Hardware: Maps, Camera, Audio, Storage
 
-Programming Elements:
+<b>Programming Elements:</b>
 
 Accessing the different hardware components of the Android system(location, camera, microphone, Accelerometer, Gyroscope)
 
-In Class Programming:
+<b>In Class Programming:</b>
 
 1.Google Maps:
 
