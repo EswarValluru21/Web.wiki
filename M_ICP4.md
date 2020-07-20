@@ -33,24 +33,50 @@ c. Reference: https://developers.google.com/maps/documentation/android-api/curre
 
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z1.png?raw=true)
+
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z2.png?raw=true)
+
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z3.png?raw=true)
+
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z4.png?raw=true)
+
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z5.png?raw=true)
+
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z6.png?raw=true)
+
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z7.png?raw=true)
+
+
 
 2.Camera:Modify the CameraActivity class to capture the image
 
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z8.png?raw=true)
+
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z9.png?raw=true)
+
 
 3.Audio (microphone): Modify the AudioRecordingActivity class to record and reply the audio
 
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z10.png?raw=true)
+
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z11.png?raw=true)
+
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z12.png?raw=true)
+
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z13.png?raw=true)
+
+
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z14.png?raw=true)
 
 4.Storage:Modify the StorageActivity class to store and display the stored text
