@@ -97,6 +97,26 @@ c. Reference: https://developers.google.com/maps/documentation/android-api/curre
 
  
 
+<b>Outputs:</b>
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z19.png?raw=true)
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z20.png?raw=true)
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z21.png?raw=true)
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z22.png?raw=true)
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z23.png?raw=true)
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z24.png?raw=true)
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP4/Screenshots/z25.png?raw=true)
 
 
 
