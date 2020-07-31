@@ -58,7 +58,19 @@ Answer: I think you have a fever. Please take this medicine.
 
     
 
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP6/Screenshots/sp1.png?raw=true)
 
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP6/Screenshots/sp2.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP6/Screenshots/sp3.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP6/Screenshots/sp4.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP6/Screenshots/sp5.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP6/Screenshots/sp6.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP6/Screenshots/sp7.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP6/Screenshots/sp8.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP6/Screenshots/sp9.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP6/Screenshots/sp10.jpg?raw=true)
 
 
       
