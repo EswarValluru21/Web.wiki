@@ -38,13 +38,13 @@ SQLite:
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq7.png?raw=true)
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq8.png?raw=true)
 ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq9.png?raw=true)
-![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq10.png?raw=true)
-![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq11.png?raw=true)
-![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq12.png?raw=true)
-![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq13.png?raw=true)
-![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq14.png?raw=true)
-![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq15.png?raw=true)
-![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq16.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq10.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq11.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq12.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq13.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq14.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq15.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/sq16.jpg?raw=true)
 
 
        
@@ -56,23 +56,22 @@ Firebase:
 • Log out
 • Delete feature
 
-
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f1.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f2.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f3.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f4.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f5.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f6.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f7.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f8.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f9.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f10.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f11.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f12.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f13.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f14.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f15.png?raw=true))
-![](![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f16.png?raw=true))
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f1.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f2.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f3.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f4.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f5.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f6.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f7.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f8.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f9.png?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f10.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f11.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f12.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f13.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f14.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f15.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_ICP5/Screenshots/f16.jpg?raw=true)
 
 
 
