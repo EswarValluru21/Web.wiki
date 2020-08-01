@@ -75,10 +75,14 @@ Nutrition App installed on Android phone:
  
 •	This is our Home Screen and when ever the user visits  ,this is the first page they encounter.
 
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/1.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/2.jpg?raw=true)
 
  
 •	This is the registration page that is displayed when you want to register.
- 
+ ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/3.jpg?raw=true)
+
+
 
 
 
@@ -91,13 +95,18 @@ Nutrition App installed on Android phone:
 
 
 •	This is the Social Page for Contacting or for help:
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/19.jpg?raw=true)
+
 
 •	This is the contact us page where all the details are provided for help.
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/18.jpg?raw=true)
+
 
 •	If you press on the pic of the person , you will be redirected to the social website of that person.
 
 
  
+
  
 •	This page display the amount of calories for the cake.
 
@@ -108,6 +117,9 @@ Nutrition App installed on Android phone:
 •	When you click on the Calculate Calories, it will be redirected to the following page.
 
 •	This is Calories Calculator page.
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/16.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/7.jpg?raw=true)
+
 
 •	Here you can enter the food name and search for the calories.
 
@@ -146,30 +158,41 @@ Nutrition App installed on Android phone:
 •	This page also indicates the calorie analysis.
 
 •	The check again button in this page is used to check if you want to check for new profile.
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/14.jpg?raw=true)
 
  
 •	After clicking on the check again button the following screen appears.
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/15.jpg?raw=true)
+
 
 •	It has two buttons: Show Analysis and Restart Body Analysis.
 
 •	Clicking on the Show Analysis button you will be redirected to profile page.
 
 •	Clicking on Restart Body Analysis button you will be redirected to the main page where you need to reenter all the details and check for another profile.
+
  
 •	Help icon at the end of three activity gives you the information about each activity.
  
    
 •	In the following page you need to enter the weight in kgs, height in cms, age in years.
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/13.jpg?raw=true)
+
 
 •	Then clicking on the analyze data button, based on the weight, height the BMI and body water analysis is displayed on the page.
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/14.jpg?raw=true)
+
   
 •	After selecting the gender, certain range of physical activities gets displayed.
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/12.jpg?raw=true)
+
 
 •	Then you can select any of the options available in order to calculate the BMI and health analysis.
  
 •	The following screenshot shows the navigation menu.
 
 •	The menu has home, calculate calories and about options.
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/11jpg?raw=true)
 
  
 •	After successful login the following screen gets displayed.
@@ -177,17 +200,21 @@ Nutrition App installed on Android phone:
 •	Here you need to select the gender before proceeding.
 
 
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/10.jpg?raw=true)
 
-•	The following page is the login where you need give your credentials and log into the app.
+
  
-•	The below screen is the registration page.
 
 •	There are also validations for all the mandatory fields.
 
-•	If all the validations are satisfied, the user profile gets successfully created.
-•	     
+•	If all the validations are satisfied, the user profile gets successfully created.     
 •	The below is the camera hardware component, by using which we can upload our photo and that gets assigned as our profile picture.
-•	  
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/4.jpg?raw=true)
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/5.jpg?raw=true)
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/6.jpg?raw=true)
+
+
 •	You can either click a picture of yours or upload it from your local.
 •	If you don’t want to a picture to be assigned to your profile you can simply click on cancel.
  
