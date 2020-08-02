@@ -220,57 +220,63 @@ Nutrition App installed on Android phone:
  
 Database:
  
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/28.png?raw=true)
 
 
 Source code:
-•	The following is the code screenshot of SplashActivity.java
+
+•	The following is the code screenshot of MainActivity.java
 
  
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/20.png?raw=true)
+
+
+
+
 
 •	Android Manifest.xml file :
 
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/21.png?raw=true)
+
+
+
+
+•	f2_layout.xml file :
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/22.png?raw=true)
+
+•	create_account.xml file :
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/23.png?raw=true)
+
+•	LoginPage.java file :
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/24.png?raw=true)
+
+
+•	SplashActivity.java file :
+
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/25.png?raw=true)
+
+
+•	AboutActivity.java file :
+
+![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/26.png?raw=true)
+
+•	ApiActivity.java file :
+
+ ![](https://github.com/EswarValluru21/Web/blob/master/Mobile_Project/Screenshots/27.png?raw=true)
+
+
+
+APIs Used:
+Nutitionix
+Firebase
  
 
-
  
-•	F2layout.xml file screenshot:
-
-
- 
-
-•	Create_account.xml file:
-
- 
-
-•	Activity_about.xml file:
- 
-
-•	Activity_api.xml file:
- 
-
-•	Activity_main.xml file screenshot:
-
- 
-
-•	Activity_splash.xml file:
- 
-
-
-•	Loginpage.java file:
- 
-
- 
- 
-•	Forgot_password.xml file:
- 
-•	First_screen.xml:
-
- 
-
-•	F4_layout.xml file:
- 
-
-•	F2_layout.xml :
  
 
 GitHub Link:
