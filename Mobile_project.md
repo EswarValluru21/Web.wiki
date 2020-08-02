@@ -1,15 +1,15 @@
  
-WEB/ MOBILE PROGRAMMING
+##  WEB/ MOBILE PROGRAMMING
 
-CSEE 5590-0003
+### CSEE 5590-0003
 
-(Summer 2020)
+### (Summer 2020)
 
-Mobile – Exam
+### Mobile – Exam
 
-NUTRITION APP
+### NUTRITION APP
 
-Team: 
+<b>Team: </b>
 
 Vishnu Vardhan Manne (22)
 
@@ -23,18 +23,18 @@ Department of Computer Science
 
 University of Missouri - Kansas City
 
-Introduction:
+### Introduction:
 
 •	Now a days, many people are worried about the healthy diet and many people have no idea of the amount of calories they consume each day , our Nutrition point is an android application that helps the users regarding the amount of water they need to consume everyday  based on the BMI  and also the calorie counter field in the application also helps the users to know how much amount of calories a food item add on.
 
 .   
-Objectives:
+### Objectives:
 
 •	To develop an Android Application for Health Nutrition.
 
 •	As the user needs to Signup initially, to store all the User Credentials we are using the database Firebase  
 
-Technologies Used:
+### Technologies Used:
 
 •	Android Studio (Platform)
 
@@ -45,7 +45,7 @@ Technologies Used:
 •	Java
 
 
-Workflow/ Architecture:
+### Workflow/ Architecture:
 
 Client- side Workflow:
 
@@ -69,7 +69,7 @@ Client- side Workflow:
 •	Authorized users can only login to the web application i.e., the credentials stored in the database need to match the login details.
 
 
-User Interface/ Working Screens:
+### User Interface/ Working Screens:
 
 Nutrition App installed on Android phone:
  
@@ -279,17 +279,9 @@ Firebase
  
  
 
-GitHub Link:
 
-1.	Source Code Link:
 
-https://github.com/EswarValluru21/Web/tree/master/Mobile_project
-
-2. Wiki Link: 
-
-https://github.com/EswarValluru21/Web/wiki/Mobile_project
-
-Contribution:
+### Contribution:
 
 Vishnu Vardhan Manne – 25% 
 
@@ -299,15 +291,15 @@ Sai Jaswanth Gattidi – 25%
 
 Vandith Thotla – 25%
 
-Challenges/ Issues:
+### Challenges/ Issues:
 •	The biggest challenges that we faced is the database connection, as we have done it from the scratch.
 
-References:
+### References:
 
 •	https://developer.android.com/reference/kotlin/androidx/packages
 
 •	https://www.tutorialspoint.com/firebase/index.htm
 
-Conclusion:
+### Conclusion:
 
 Thus, we have developed an Android Application for Health Guide using Android Studio as a platform. By using this application, one can count the calories of any food item they want to eat. This app also indicates the amount of water a person needs to consume each day to stay healthy.
